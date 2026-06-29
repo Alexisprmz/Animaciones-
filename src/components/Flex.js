@@ -1,7 +1,7 @@
 import { View, Text, StyleSheet } from 'react-native'
 import React from 'react'
 
-const App = () => {
+const FlexLayout = () => {
   return (
     <View style={styles.container}>
       <View style={styles.caja1}></View>
@@ -39,6 +39,6 @@ const styles = StyleSheet.create({
   }
 })
 
-export default App
+export default FlexLayout
 
 

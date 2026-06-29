@@ -1,12 +1,12 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
-import Animaciones1 from './src/components/Animaciones1';
-import Animaciones2 from './src/components/Animaciones2';
+import { StyleSheet, View } from 'react-native';
+import AnimatedImage from './src/components/animatedImage';
 
 export default function App() {
   return (
     <View style={styles.container}>
-    <Animaciones2 />
+      <AnimatedImage/>
+      <StatusBar style="auto" />
     </View>
   );
 }
@@ -19,5 +19,3 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
 });
-
-

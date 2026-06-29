@@ -7,7 +7,7 @@ const Animaciones2 = () => {
     Animated.timing(animacion, {
        toValue: 450, //valor al que va a llegar
        duration: 10000, //duracion de la animacion
-       useNativeDriver: true, // usar el driver nativo para mejor rendimiento
+       useNativeDriver: false, // usar el driver nativo para mejor rendimiento (false porque animamos width)
     }).start();
   }, [])
 
