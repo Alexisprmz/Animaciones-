@@ -1,21 +1,11 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, View } from 'react-native';
-import AnimatedImage from './src/components/animatedImage';
+import { StatusBar } from 'react-native'
+import CajaAzul from './src/components/CajaAzul'
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <AnimatedImage/>
-      <StatusBar style="auto" />
-    </View>
-  );
+    <>
+      <StatusBar barStyle="dark-content" />
+      <CajaAzul />
+    </>
+  )
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
